@@ -627,7 +627,7 @@ p.catalog__load-text {
 
 .svg_footer {
   position: absolute;
-  bottom: 100px;
+  bottom: 200px;
   right: 72px;
   z-index: 0;
 }
